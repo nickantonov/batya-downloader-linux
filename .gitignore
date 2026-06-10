@@ -1,0 +1,30 @@
+# Build output
+dist/
+build/
+AppDir/
+squashfs-root/
+*.AppImage
+*.spec.bak
+
+# FFmpeg (скачивается при сборке)
+bin/ffmpeg
+bin/ffprobe
+bin/*.tar.xz
+
+# PyInstaller
+*.pyc
+__pycache__/
+*.pyo
+
+# Пользовательский конфиг (создаётся при запуске)
+config.json
+
+# Python env
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp

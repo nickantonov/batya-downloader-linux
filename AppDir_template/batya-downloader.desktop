@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Батя Downloader
+Name[en]=Batya Downloader
+Comment=Скачивай YouTube-видео одним кликом
+Comment[en]=Download YouTube videos in one click
+Exec=BatyaDownloader
+Icon=batya-downloader
+Type=Application
+Categories=Network;Video;
+StartupNotify=true
